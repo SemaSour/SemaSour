@@ -1,6 +1,4 @@
-I usually sit on idv, ennea, roblox and genshin zones
-
-
+main fds identity V, persona 2-5, genshin, f&h, roblox (phighting, regrevator etc.) and more
    
 
 
